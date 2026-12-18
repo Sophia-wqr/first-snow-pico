@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>白色平安夜 · 初雪之城</title>
+<style>
+:root{--ink:#253d4b;--gold:#94632b;--paper:#fcfaf5;--serif:"Songti SC","STSong","Songti TC","Noto Serif CJK SC","SimSun",serif;color:var(--ink);font:15px "PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}html,body,#world,#intro{margin:0;width:100%;height:100%;overflow:hidden}body{background:#f3f8fb;user-select:none;-webkit-user-select:none}
+[hidden]{display:none!important}button{color:inherit;background:none;border:none;padding:0;cursor:pointer;font:inherit;letter-spacing:.1em;transition:color .3s}button:hover{color:var(--gold)}button:focus-visible{outline:1px solid currentColor;outline-offset:5px}#world{position:fixed;inset:0;display:block;touch-action:none}.live #world{cursor:crosshair}
+#intro{position:fixed;inset:0;pointer-events:none}#intro button{pointer-events:auto}
+#copy{position:absolute;left:11%;top:43%;transform:translateY(-45%)}h1{font-family:var(--serif);font-weight:500;margin:16px 0 10px -5px;font-size:clamp(48px,5.88vw,108px);letter-spacing:.074em;line-height:1.36;text-shadow:0 1px 3px #ffffff95}
+#copy .en{font:clamp(11px,1vw,17px) Georgia,serif;letter-spacing:.46em;color:#766139;display:flex;align-items:center;gap:1.2em}#copy .en svg{width:2.1em;height:2.1em;stroke:#9a773a;fill:none}
+#copy p{letter-spacing:.23em;line-height:2.1;font-size:clamp(13px,1.1vw,18px);margin:0 0 clamp(28px,5.6vh,64px);font-family:var(--serif);font-weight:500}
+#start{display:flex;align-items:center;gap:clamp(20px,3vw,55px)}
+#start button{display:inline-flex;justify-content:center;align-items:center;gap:14px;font-size:clamp(14px,1.12vw,19px);padding:11px 0;font-weight:500;border-bottom:1px solid transparent}
+#start button svg{width:23px;fill:none;stroke:currentColor;stroke-width:1.3}#start button.primary{border-bottom-color:currentColor;color:#82531b}
+#intro aside{position:absolute;left:11%;bottom:6%;font-size:12px;letter-spacing:.13em;display:flex;align-items:center;gap:10px}
+nav{position:fixed;right:3.6%;top:max(24px,4%);display:flex;gap:24px;align-items:center;z-index:4}
+nav button{display:flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.06em;padding:5px 2px;min-height:33px}nav svg,#intro aside svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.45;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.live #calm,.live #mic span,body:not(.live) #exit,.simOn nav,.simOn #note,.simOn #resume,.simOn #again,.simOn #ending{display:none}
+.live nav{opacity:.64;gap:19px}.live nav:hover{opacity:1}.dark nav{color:var(--paper)}[aria-pressed=true] .slash{display:none}#mic[aria-pressed=true]{color:#ad7022}.dark #mic[aria-pressed=true]{color:#ffcf7e}
+#note,#toast,#again,#resume{position:fixed;bottom:max(7.4%,30px);left:50%;transform:translateX(-50%);font-size:clamp(14px,1.16vw,19px);letter-spacing:.12em;width:max-content;max-width:93vw;text-align:center;padding:9px 19px;line-height:1.6;border-radius:32px;color:#264052;background:#ffffffc4;transition:opacity .6s;pointer-events:none}
+.dark #note,.dark #again{color:#fffcf2;background:#081735a3}#note:empty{opacity:0}#toast{bottom:auto;top:11%;font-size:13px;z-index:9}
+#again,#resume{bottom:26%;pointer-events:auto;border:1px solid #b6a57868;font-size:15px}#resume{bottom:50%}
+#ending{position:fixed;left:0;right:0;top:37%;text-align:center;pointer-events:none;font:clamp(32px,4.4vw,80px) var(--serif);letter-spacing:.18em;animation:fade 2.8s ease both}
+#ending small{display:block;margin-top:23px;font:italic 20px Georgia,serif;color:var(--gold);letter-spacing:.1em}
+#loading{position:fixed;inset:0;display:grid;place-items:center;background:#eff4f5;font:18px var(--serif);letter-spacing:.23em;z-index:20}
+dialog{border:none;border-radius:6px;color:var(--ink);background:#fdfbf6;padding:36px 40px;width:min(500px,90%);box-shadow:0 20px 90px #1232}dialog::backdrop{background:#11223450;backdrop-filter:blur(6px)}
+dialog h2{font:28px var(--serif);margin:0}dialog p{white-space:pre-line;font-size:14px;line-height:1.85;letter-spacing:.05em}dialog button{color:var(--gold);padding:6px 0;border-bottom:1px solid}
+#simulation{position:fixed;inset:0;pointer-events:none}#simulation div{position:absolute;top:14px;background:#fffef1bc;padding:7px 14px;white-space:nowrap;font-size:12px;border-radius:25px;display:flex;align-items:center;gap:20px}
+#simulation .bar{right:14px;pointer-events:auto}#simulation .badge{left:14px}#simulation.dual:after{content:"";position:absolute;left:50%;height:100%;border-right:1px solid #26384880}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media(max-aspect-ratio:4/5){#copy{top:14%;left:0;width:100%;text-align:center;transform:none}#copy .en,#start,#intro aside{justify-content:center}#copy p{margin-bottom:12px;font-size:14px}#copy h1{font-size:11.5vw;margin:9px 0}#intro aside{left:0;right:0;bottom:4%}nav{gap:14px;top:12px}#simulation .badge{display:none}#note{font-size:13px;letter-spacing:.045em;padding:8px 13px}#start{gap:29px}}
+@media(max-height:500px){#intro aside{display:none}#copy h1{font-size:8vw;margin:5px 0}#copy p{margin-bottom:10px}nav{top:9px}}
+body{background:#101c34}
+#loading{color:#ffe9c8;background:#14233a}
+#intro,body:not(.live) nav{color:#fcf6e7}
+#intro{background:linear-gradient(92deg,rgba(12,24,48,.63) 0%,rgba(12,24,48,.29) 35%,rgba(20,29,50,.005) 67%)}
+#copy{top:44.6%;left:10.6%}#copy h1{text-shadow:0 1px 21px rgba(19,32,62,.45);font-weight:400;font-size:clamp(48px,5.92vw,116px);letter-spacing:.08em;margin:16px 0 11px -4px}
+#copy p{letter-spacing:.19em;font-size:clamp(14px,1.13vw,20px);color:#ecedf0}
+#copy .en,#start button.primary{color:#ffda9f}#copy .en svg{stroke:#ffd899}
+#start button.primary{border-bottom-color:#e3b97bb3}
+#start button:hover,nav button:hover{color:#f6c988}
+#start button{font-weight:400}
+#intro aside{opacity:.77;left:10.6%}
+.dark #note{background:transparent;bottom:max(4.3%,24px);color:#fffcf0;text-shadow:0 1px 4px #031128,0 0 18px #021027,0 0 34px #0a182d;font-size:clamp(15px,1.35vw,22px);font-family:var(--serif);letter-spacing:.15em}
+#note::before{content:"";position:absolute;left:-22px;right:-22px;top:-26px;bottom:-26px;background:radial-gradient(ellipse at center,#07163069,transparent 70%);z-index:-1}
+#ending{font-size:clamp(26px,3.36vw,81px);letter-spacing:.105em;top:18.4%;color:#fff4df;text-shadow:0 0 6px #0b193a,0 0 33px #122546}
+#ending small{color:#ffdc9d;margin-top:1.42vh;letter-spacing:.152em;text-shadow:0 0 6px #0b193a,0 0 18px #172944}
+#again{bottom:12%;color:#fdf2db}
+@media(max-aspect-ratio:4/5){#copy{top:12.1%;left:0}#intro aside{left:0}#copy h1{font-size:11.2vw;margin:11px 0 8px}#copy p{font-size:13px;letter-spacing:.135em}
+#intro{background:linear-gradient(180deg,rgba(12,24,48,.58),rgba(12,24,48,.36) 32%,transparent 62%,rgba(12,24,48,.4) 100%)}
+.dark #note{font-size:15px;letter-spacing:.052em;max-width:95vw;padding:8px 9px;text-wrap:balance}}
+@media(max-height:500px){#copy{top:48%}#copy h1{font-size:7.4vw;margin:5px 0}#copy p{margin-bottom:5px}#copy .en{font-size:10px}#start button{padding:6px 0}}
+#loading{background:#000}
+body::after{content:"";pointer-events:none;position:fixed;inset:0;background:#000;opacity:0;z-index:30;animation:inkNight 2.16s ease-in-out both}
+@keyframes inkNight{0%,19%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){body::after{animation-duration:.36s}}
+.dark #note.window{bottom:auto;top:max(9.6%,63px);max-width:94vw}
+@media(max-width:580px){#ending{font-size:clamp(22px,6.1vw,29px);letter-spacing:.027em}}
+</style></head><body><canvas id="world"></canvas>
+<div id="intro"><div id="copy">
+<div class="en"><svg viewBox="-18 -18 36 36"><path d="M0 -18 Q1 -1 13 0Q1 1 0 18Q-1 1 -13 0Q-1 -1 0 -18ZM-8 -9L8 9M-8 9L8 -9"/></svg>SILENT NIGHT</div>
+<h1>白色平安夜</h1><p>山那边的孩子，从未见过雪。</p>
+<div id="start"><button class="primary" id="play">走进雪夜<svg viewBox="0 0 28 16"><path d="M1 8H26M18 2l8 6-8 6"/></svg></button><button id="vr"><svg viewBox="0 0 26 19"><path d="M3 3q10-2 20 0q3 6 1 12q-5 3-8-1q-3-4-6 0q-3 4-8 1Q0 9 3 3Z"/><path d="M5 7h4M17 7h4"/></svg>进入 VR</button></div></div>
+<aside><svg viewBox="0 0 24 24"><path d="M3 14V12a9 9 0 0 1 18 0v3M3 12h4v9H5q-2 0-2-2ZM21 12h-4v9h2q2 0 2-2Z"/></svg>建议戴上耳机</aside></div>
+<nav><button id="calm" aria-pressed="false">飞行 · 标准</button>
+<button id="mic" aria-label="麦克风" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="9" y="2" rx="3" width="6" height="13"/><path d="M5 10q0 8 7 8t7-8M12 18v4M9 22h6"/><path class="slash" d="M3 3l18 18"/></svg><span>开启吹气</span></button>
+<button id="mute" aria-label="静音" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3Z"/><path class="slash" d="M16 8q4 4 0 8M19 5q6 7 0 14"/><path id="off" d="M16 9l6 6m0-6l-6 6" opacity="0"/></svg></button>
+<button id="help" aria-label="玩法"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2q-2 1-2 3M12 17h.01"/></svg></button>
+<button id="exit" aria-label="返回封面"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></svg></button></nav>
+<div id="note"></div><div id="toast" hidden></div><div id="ending" hidden>平安夜，山那边下雪了。<small>Merry Christmas</small></div><button id="again" hidden>再过一次平安夜</button><button id="resume" hidden>继续飞行</button>
+<div id="simulation" hidden><div class="badge">左键握取或投掷 · 右键转头</div><div class="bar"><button id="stereo">单眼 · V</button><button id="front">回正 · F</button><button id="leave">退出 · Esc</button></div></div>
+<dialog id="info"><h2></h2><p></p><button>知道了</button></dialog><div id="loading"></div>
+<script>/*GAME*/</script></body></html>

@@ -1,0 +1,5 @@
+art.firstsnow.noel:drawable/icon_3d_layer_0 = 0x7f060011
+art.firstsnow.noel:drawable/icon_3d_sdf_0 = 0x7f060012
+art.firstsnow.noel:mipmap/ic_spatial_launcher = 0x7f0a0005
+art.firstsnow.noel:array/icon_3d_list = 0x7f0f0000
+art.firstsnow.noel:array/icon_sdf_list = 0x7f0f0001
