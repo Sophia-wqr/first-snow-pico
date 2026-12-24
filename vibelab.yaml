@@ -1,0 +1,51 @@
+---
+app:
+  id: '7720717809717657600'
+  name: 白色平安夜
+  slogan: 抱起白鹿，用十一颗雪球敲响圣诞旋律，给山那边的孩子送去第一场雪。
+  description: |-
+    【PICO Space Program 参赛作品】山那边的孩子从没见过雪。今年平安夜，他们给圣诞老人写了一封信。
+
+    黑暗里先传来一声鹿鸣。低头看看，把小白鹿轻轻捧起来。等它从怀里跳下去，脚边就会留下一串发光的蹄印。顺着蹄印望去，林子尽头有一点金光。
+
+    朝那里掷一颗雪球。一截松枝接住了它，枝头落下一声铃响。再掷一颗，旋律又多了一个音。当十一颗雪球把整棵树画出来，轻轻吹一口气，积雪簌簌落下，树下露出一份礼物。
+
+    拆开信，低头看看自己的双手。今晚，轮到你来当圣诞老人了。
+
+    跟着白鹿坐上雪橇，越过山口。小镇里黑漆漆的，直到你撒出第一捧雪，才有一扇窗亮起来。等雪橇停稳，记得把手边的小雪人递给窗前的孩子。
+
+    单人坐姿体验，支持手势与手柄。可在开场切换舒缓飞行。无需账号，长按即可召风，麦克风可选。
+  tags:
+  - vibelab_server_vibe_app_tag_casual_puzzle
+  category: game
+  icon: assets/icon.jpg
+  landscape: assets/landscape.jpg
+  detail_images:
+  - assets/detail-1.jpg
+  - assets/detail-2.jpg
+  - assets/detail-3.jpg
+  - assets/detail-4.jpg
+  - assets/detail-5.jpg
+  - assets/detail-6.jpg
+  videos:
+  - file: assets/preview.mp4
+    cover: assets/film-cover.jpg
+version:
+  name: V1.3.2
+  notes: |-
+    1. 将《白色平安夜》适配到 PICO Android Spatial，保留原故事、十一颗雪球奏出的旋律与送雪结局。
+    2. 调整托起白鹿时的手掌朝向和放手动作，保留手柄托举与长按召风。
+    3. 抬高舒缓飞行经过山口时的路线，减轻近处山体对视野的遮挡。
+  review_notes: PICO Space Pro 单人坐姿。选择「走进雪夜」，用拇指与食指捏住白鹿上提，或对准它持续按住扳机，抱起后松开。瞄准金光，按住再松开，累计命中十一颗雪球。长按约一秒即可召风，拒绝麦克风不影响通关。拆礼物、读信，红手套出现后登车。两种飞行均约
+    48 秒，舒缓路线可在开场选择。看见屋顶后向两侧送雪至少三次。最后捏住小雪人，向孩子伸手松开。结尾可重玩或退出。无需登录。工程根目录执行 ./gradlew
+    assembleRelease，正式包名 art.firstsnow.noel。 使用裸手时，可在开场点「开启手势」。
+build:
+  repo_url: https://github.com/Sophia-wqr/first-snow-pico
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: OpenAI Codex
+  ai_model: GPT-6
+  features:
+  - hand_tracking
+  - controller_support
+  teammates: []
