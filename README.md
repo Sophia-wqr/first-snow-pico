@@ -1,15 +1,22 @@
-# 白色平安夜
-**初雪之城　·　PICO Space Program 2026 中国区开发者大赛**
+# [⬇ 下载《白色平安夜》APK](https://github.com/Sophia-wqr/first-snow-pico/releases/download/v1.3.1/FirstSnow-PICO-V1.3.1.apk)
 
-平安夜，山那边的孩子给圣诞老人写了一封信。他们从没见过雪，想知道雪落在手里是什么感觉。你遇见了一只小白鹿，而能把这场雪带过山的，也许正是你。
+**PICO Space Pro　·　V1.3.1　·　61.2 MB**
+
+无需登录 GitHub。点击上方标题即可下载签名安装包。
+
+**[备用下载 APK](https://raw.githubusercontent.com/Sophia-wqr/first-snow-pico/main/FirstSnow-PICO-V1.3.1.apk)**　·　[查看发布页](https://github.com/Sophia-wqr/first-snow-pico/releases/tag/v1.3.1)　·　[手势和手柄操作](#安装及体验)
 
 ## 下载与安装
 
-**[下载《白色平安夜》V1.3.1 签名 APK](https://github.com/Sophia-wqr/first-snow-pico/releases/download/v1.3.1/FirstSnow-PICO-V1.3.1.apk)**　·　[备用下载](https://raw.githubusercontent.com/Sophia-wqr/first-snow-pico/main/FirstSnow-PICO-V1.3.1.apk)
-
-两个链接提供同一份 PICO Space Pro 安装包（arm64-v8a，61,197,080 字节）。下载后，通过 PICO 开发者工具将 APK 安装到头显，在应用库打开「白色平安夜」。[查看手势和手柄操作](#安装及体验)
+两个下载入口提供同一份安装包（arm64-v8a，61,197,080 字节）。下载后，通过 PICO 开发者工具将 APK 安装到头显，在应用库打开「白色平安夜」。
 
 此安装包对应[参赛源码 5142f9f0](https://github.com/Sophia-wqr/first-snow-pico/commit/5142f9f02189ecd541e0186604c2b582133970a9)。仓库根目录的 [FirstSnow-PICO-V1.3.1.apk](./FirstSnow-PICO-V1.3.1.apk) 与送测文件「白色平安夜.apk」内容相同。
+
+## 白色平安夜
+
+**初雪之城　·　PICO Space Program 2026 中国区开发者大赛**
+
+平安夜，山那边的孩子给圣诞老人写了一封信。他们从没见过雪，想知道雪落在手里是什么感觉。你遇见了一只小白鹿，而能把这场雪带过山的，也许正是你。
 
 | 参赛信息 | 取值 |
 | --- | --- |
